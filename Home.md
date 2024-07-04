@@ -2,11 +2,13 @@ Screenshots of the application:
 
 Main page:
 
-![to_do_main_view](https://github.com/marcinwrona4/what_to_do/assets/44805682/6d3dd50e-b183-4824-a937-a50ea2ed48c8)
+![index-site](https://github.com/marcinwrona4/what_to_do/assets/44805682/375c6acc-cb94-439a-9240-f965d0f7e107)
 
 Update a task site:
 
-![to_do_update](https://github.com/marcinwrona4/what_to_do/assets/44805682/0f8d986f-59d2-4120-b27c-155cf59ed41f)
+![update-site](https://github.com/marcinwrona4/what_to_do/assets/44805682/e61f1c02-7943-4200-a4aa-d48edcd04ddb)
 
 Delete a task site:
-![to_do_delete](https://github.com/marcinwrona4/what_to_do/assets/44805682/3193b980-6ecb-48d9-91fb-f144a6f0ea5a)
+
+![delete-site](https://github.com/marcinwrona4/what_to_do/assets/44805682/24ad4fe0-b5cb-4442-a88b-7eaeddbfdf03)
+
